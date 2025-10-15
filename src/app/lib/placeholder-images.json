@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A stunning modern architectural building with glass facades at dusk, reflecting the city lights.",
+      "imageUrl": "https://i.ibb.co/XZq70JY0/1.jpg",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "hero-2",
+      "description": "A diverse team of engineers and architects collaborating over a digital model in a modern office.",
+      "imageUrl": "https://i.ibb.co/cSZYdbhq/2.jpg",
+      "imageHint": "engineering collaboration"
+    },
+    {
+      "id": "hero-3",
+      "description": "Close-up of an architectural blueprint with drafting tools.",
+      "imageUrl": "https://i.ibb.co/PsHwQx8S/3.jpg",
+      "imageHint": "architectural blueprint"
+    },
+    {
+      "id": "hero-4",
+      "description": "A sustainable building featuring a lush vertical garden facade, blending nature and urban design.",
+      "imageUrl": "https://i.ibb.co/q3svyY5y/4.jpg",
+      "imageHint": "sustainable building"
+    },
+    {
+      "id": "hero-5",
+      "description": "Construction cranes silhouetted against a golden hour sky, symbolizing industry growth and development.",
+      "imageUrl": "https://i.ibb.co/qMN1rPT2/5.jpg",
+      "imageHint": "construction cranes"
+    }
+  ]
+}

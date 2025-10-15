@@ -1,0 +1,70 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A stunning modern architectural building with glass facades at dusk, reflecting the city lights.",
+      "imageUrl": "https://i.ibb.co/XZq70JY0/1.jpg",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "hero-2",
+      "description": "A diverse team of engineers and architects collaborating over a digital model in a modern office.",
+      "imageUrl": "https://i.ibb.co/cSZYdbhq/2.jpg",
+      "imageHint": "engineering collaboration"
+    },
+    {
+      "id": "hero-3",
+      "description": "Close-up of an architectural blueprint with drafting tools.",
+      "imageUrl": "https://i.ibb.co/PsHwQx8S/3.jpg",
+      "imageHint": "architectural blueprint"
+    },
+    {
+      "id": "hero-4",
+      "description": "A sustainable building featuring a lush vertical garden facade, blending nature and urban design.",
+      "imageUrl": "https://i.ibb.co/q3svyY5y/4.jpg",
+      "imageHint": "sustainable building"
+    },
+    {
+      "id": "hero-5",
+      "description": "Construction cranes silhouetted against a golden hour sky, symbolizing industry growth and development.",
+      "imageUrl": "https://i.ibb.co/qMN1rPT2/5.jpg",
+      "imageHint": "construction cranes"
+    },
+    {
+      "id": "post-1",
+      "description": "An architectural blueprint on a wooden desk",
+      "imageUrl": "https://images.unsplash.com/photo-1717250266254-ae1611936b7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob3VzZSUyMGJsdWVwcmludHxlbnwwfHx8fDE3NTk1Mjc0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house blueprint"
+    },
+    {
+      "id": "post-2",
+      "description": "A sustainable building with a green roof",
+      "imageUrl": "https://images.unsplash.com/photo-1569227997603-33b9f12af927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXN0YWluYWJsZSUyMGJ1aWxkaW5nfGVufDB8fHx8fDE3NTk1MDYzOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sustainable building"
+    },
+    {
+      "id": "post-3",
+      "description": "A minimalist interior with simple furniture",
+      "imageUrl": "https://images.unsplash.com/photo-1612196808827-9ff25cb6137a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtaW5pbWFsaXN0JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzU5NTMxNjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist interior"
+    },
+    {
+      "id": "post-4",
+      "description": "An aerial view of thoughtful urban design",
+      "imageUrl": "https://images.unsplash.com/photo-1644988666953-cf33cb5b3e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx1cmJhbiUyMGRlc2lnbnxlbnwwfHx8fDE3NTk1Mjc0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "urban design"
+    },
+    {
+      "id": "post-5",
+      "description": "A detailed 3D model of a house",
+      "imageUrl": "https://images.unsplash.com/photo-1683628005537-17796b903ea7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcmNoaXRlY3R1cmFsJTIwbW9kZWx8ZW58MHx8fHwxNzU5NDY0NTE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architectural model"
+    },
+    {
+      "id": "post-6",
+      "description": "A cozy living room with natural light",
+      "imageUrl": "https://images.unsplash.com/photo-1674230227190-05b589f2f730?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3p5JTIwbGl2aW5ncm9vbXxlbnwwfHx8fDE3NTk0NjU5Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy livingroom"
+    }
+  ]
+}
